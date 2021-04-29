@@ -1,13 +1,13 @@
 tbd
 
 
-Meldingstype: no.ks.fiks.gi.plan.oppdatering.opprettplan.v2
+Meldingstype: `no.ks.fiks.gi.plan.oppdatering.opprettplan.v2`
 
 Json schema: .v2.schema.json
 
 Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/ePlansak/ks.fiks.io.eplansak.sample/ks.fiks.io.eplansak.sample/sampleOpprettePlan.json
 
-Forventet resultat: no.ks.fiks.gi.plan.oppdatering.meldingomplanident.v2
+Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.meldingomplanident.v2`
 
 
 
