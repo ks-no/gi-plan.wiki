@@ -2,7 +2,22 @@
 
 - [Finn planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
   - [Resultat planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
-- ...resten fra eksisterende GI plan innsyn
+- Finn planer
+- Finn dispensasjoner
+- Finn planbehandlinger
+- Hent arealplan
+- Hent gjeldende planbestemmelser
+- Hent aktører
+- Hent relaterte planer
+- Hent kodeliste
+- Finn plandokumenter
+- Hent planfil
+- Finn planer for område
+- Hent bbox for plan
+- Hent planområder
+- Sjekk midlertidig forbud
+
+Dette er listen over eksisterende tjenester i v1
 
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
 
