@@ -3,8 +3,7 @@
 Meldingstype: `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
 
 Json Schema: https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2.schema.json
-
-Eksempel: 
+Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/ePlansak/ks.fiks.io.eplansak.sample/ks.fiks.io.eplansak.sample/samplePlanleggingIgangsatt.json
 
 Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
 
