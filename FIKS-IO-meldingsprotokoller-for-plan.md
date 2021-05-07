@@ -23,4 +23,5 @@ Dette er listen over eksisterende tjenester i v1
 
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
-- ...resten fra brukerhistorier
+- [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
+- [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
