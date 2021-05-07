@@ -9,6 +9,8 @@ Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/ePlansak/k
 
 Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.meldingomplanident.v2`
 
+Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleNyPlanident.json
+
 Tilbakemelding kan også være:
 
 - `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
