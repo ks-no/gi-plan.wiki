@@ -1,9 +1,9 @@
-tbd
+![](https://github.com/ks-no/gi-plan/blob/master/Schema/OpprettArealplan.png)
 
 
 Meldingstype: `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 
-Json schema: .v2.schema.json
+Json schema: https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2.schema.json
 
 Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/ePlansak/ks.fiks.io.eplansak.sample/ks.fiks.io.eplansak.sample/sampleOpprettePlan.json
 
