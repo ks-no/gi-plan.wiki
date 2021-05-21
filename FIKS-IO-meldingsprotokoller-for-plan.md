@@ -26,6 +26,7 @@ Dette er listen over eksisterende tjenester i v1
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
 - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.besluttetoffentligettersyn.v2`
+- [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
   - [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
   - [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
