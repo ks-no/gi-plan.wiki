@@ -32,6 +32,7 @@ Dette er listen over eksisterende tjenester i v1
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.kunngjøringplanvedtak.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
 
+Generell:
 - [Oppdater arealplan]([Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
 
 Andre:
