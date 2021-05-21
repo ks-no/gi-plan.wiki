@@ -1,0 +1,1 @@
+![](https://github.com/ks-no/gi-plan/blob/master/Schema/Kunngj%C3%B8ringPlanvedtak.png)
