@@ -1,3 +1,5 @@
+Kommunen har besluttet at planprosessen starter opp. 
+
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanleggingIgangsatt.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
