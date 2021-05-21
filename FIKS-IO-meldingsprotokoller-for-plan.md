@@ -33,7 +33,7 @@ Dette er listen over eksisterende tjenester i v1
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
 
 Generell:
-- [Oppdater arealplan]([Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
 
 Andre:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
