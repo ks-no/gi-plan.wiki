@@ -1,3 +1,5 @@
+Planinitiativ registeres som omriss i planregister
+
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/RegistrerPlanavgrensning.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
