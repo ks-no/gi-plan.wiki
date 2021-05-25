@@ -35,6 +35,7 @@ Dette er listen over eksisterende tjenester i v1
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- Planinitiativ stoppes - kandidat kostra rapportering
 
 Andre:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
