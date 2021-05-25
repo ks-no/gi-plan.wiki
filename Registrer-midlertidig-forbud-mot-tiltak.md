@@ -1,1 +1,5 @@
+Finner kommunen eller vedkommende myndighet at et område bør undergis ny planlegging, kan den bestemme at oppretting og endring av eiendom eller tiltak etter § 1–6 første og tredje ledd og andre tiltak som kan vanskeliggjøre planarbeidet, ikke kan settes i gang før planspørsmålet er endelig avgjort.
+
+https://www.regjeringen.no/no/dokument/dep/kmd/veiledninger_brosjyrer/2009/lovkommentar-til-plandelen-i-/kapittel-13-midlertidig-forbud-mot-tilta/-13-1-midlertidig-forbud-mot-tiltak/id556819/
+
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/RegistrerMidlertidigForbudMotTiltak.png)
