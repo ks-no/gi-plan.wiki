@@ -15,7 +15,7 @@
 - Finn planer for område
 - Hent bbox for plan
 - Hent planområder
-- Sjekk midlertidig forbud
+- [Sjekk midlertidig forbud](Sjekk-midlertidig-forbud)
 
 Dette er listen over eksisterende tjenester i v1
 
@@ -35,7 +35,8 @@ Dette er listen over eksisterende tjenester i v1
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- Planinitiativ stoppes - kandidat kostra rapportering
+- [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
+- [Plan avvist](Plan-avvist) - kandidat kostra rapportering
 
 Andre:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
