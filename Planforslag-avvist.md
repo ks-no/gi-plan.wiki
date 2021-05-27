@@ -1,1 +1,1 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanAvvist.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanforslagAvvist.png)
