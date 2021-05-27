@@ -1,1 +1,4 @@
+https://lovdata.no/lov/2008-06-27-71/§12-8
+Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen beslutte at initiativet skal stoppes. Slik beslutning må tas så tidlig som mulig i oppstartsfasen, og hvis ikke annet er avtalt, senest like etter at oppstartsmøte er avholdt. Beslutningen kan ikke påklages, men forslagsstilleren kan kreve å få den forelagt for kommunestyret til endelig avgjørelse. Forslagsstilleren kan ikke foreta varsling og kunngjøring etter tredje ledd før kommunen har tatt stilling til spørsmålet, og forslagsstilleren har mottatt skriftlig underretning.
+
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlaninitiativStoppet.png)
