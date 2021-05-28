@@ -8,6 +8,6 @@ vurdering. Se forskrift om behandling av private forslag til detaljregulering
 Er forslaget i samsvar med kommuneplanens arealdel eller områderegulering, kan `avslaget` kreves forelagt kommunestyret.
 https://lovdata.no/lov/2008-06-27-71/§12-11
 
-Siden avvist er forbundet med en sak som ikke er saksbehandlet (for dårlig grunnlag til å realitetsbehandles) så kan en kansje se på altarnativ som `Avslag` eller `Ikke fremmet planforslag` ?
+Siden avvist er forbundet med en sak som ikke er saksbehandlet (for dårlig grunnlag til å realitetsbehandles) så kan en kansje se på altarnativ som `Avslått` eller `Ikke fremmet` ?
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanforslagAvvist.png)
