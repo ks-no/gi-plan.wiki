@@ -20,11 +20,13 @@
 Dette er listen over eksisterende tjenester i v1
 
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
-
+Fra ePlansak:
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
+- [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
+- [Planforslag avvist](Planforslag-avvist) - kandidat kostra rapportering
 - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.besluttetoffentligettersyn.v2`
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
@@ -35,9 +37,10 @@ Dette er listen over eksisterende tjenester i v1
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
-- [Planforslag avvist](Planforslag-avvist) - kandidat kostra rapportering
+- Registrer planbehandling - kandidat isteden for detaljerte hendelser som over
+
+Fra eByggesak:
+- [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
 
 Andre:
-- [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
