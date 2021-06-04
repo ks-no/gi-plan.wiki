@@ -21,9 +21,9 @@ Dette er listen over eksisterende tjenester i v1
 
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
 Fra ePlansak:
-- [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
 - [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
+- [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
 - [Planforslag avvist](Planforslag-avvist) - kandidat kostra rapportering
