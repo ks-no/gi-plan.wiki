@@ -2,10 +2,10 @@
 
 - [Finn planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
   - [Resultat planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
-- Finn planer
-- Finn dispensasjoner
-- Finn planbehandlinger
-- Hent arealplan
+- [Finn planer](Finn planer)
+- [Finn dispensasjoner](Finn dispensasjoner)
+- [Finn planbehandlinger](Finn planbehandlinger)
+- [Hent arealplan](Hent arealplan)
 - Hent gjeldende planbestemmelser
 - Hent aktører
 - Hent relaterte planer
