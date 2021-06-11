@@ -37,7 +37,7 @@ Fra ePlansak:
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- Registrer planbehandling - kandidat isteden for detaljerte hendelser som over
+- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2` - kandidat isteden for detaljerte hendelser som over
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
