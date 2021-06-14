@@ -25,6 +25,7 @@ Fra ePlansak:
 - [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
 - Bestilling av oppstartsmøte - kandidat
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
+- [Oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
 - Kunngjøring og varsling av planoppstart - kandidat
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
