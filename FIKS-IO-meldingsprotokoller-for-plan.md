@@ -23,17 +23,27 @@ Dette er listen over eksisterende tjenester i v1
 Fra ePlansak:
 - [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
 - [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
+- Bestilling av oppstartsmøte - kandidat
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
+- Kunngjøring og varsling av planoppstart - kandidat
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
-- [Planforslag avvist](Planforslag-avvist) - kandidat kostra rapportering
+- [Planforslag ikke fremmet](Planforslag-avvist) - kandidat kostra rapportering
 - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.besluttetoffentligettersyn.v2`
+- Kunngjøring av offentlig ettersyn - kandidat
+- Høringsfrist utgått - kandidat
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
   - [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
   - [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
+  - [Planforslag ikke vedtatt](Planforslag-avvist) - kandidat kostra rapportering
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.kunngjøringplanvedtak.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
+
+- Vedtatt opphevelse
+- Trukket planforslag
+- Utgått/erstattet
+- Overstyrt
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
@@ -45,3 +55,4 @@ Fra eByggesak:
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
+- Forenklet endring av reguleringsplan
