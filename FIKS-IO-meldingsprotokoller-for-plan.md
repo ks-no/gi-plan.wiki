@@ -34,11 +34,12 @@ Fra ePlansak:
 - Høringsfrist utgått - kandidat
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
-  - [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
   - [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
   - [Planforslag ikke vedtatt](Planforslag-avvist) - kandidat kostra rapportering
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.kunngjøringplanvedtak.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
+- [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
+- Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
