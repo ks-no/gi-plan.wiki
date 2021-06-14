@@ -40,11 +40,6 @@ Fra ePlansak:
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.kunngjøringplanvedtak.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
 
-- Vedtatt opphevelse
-- Trukket planforslag
-- Utgått/erstattet
-- Overstyrt
-
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
 - [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2` - kandidat isteden for detaljerte hendelser som over
@@ -56,3 +51,7 @@ Fra eByggesak:
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
 - Forenklet endring av reguleringsplan
+- Vedtatt opphevelse
+- Trukket planforslag
+- Utgått/erstattet
+- Overstyrt
