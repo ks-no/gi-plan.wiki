@@ -1,4 +1,4 @@
-![Finn planer for matrikkelenhet](/../../blob/master/Schema/FinnPlanerForMatrikkelenhet.png)
+![Finn planer for matrikkelenhet](blob/master/Schema/FinnPlanerForMatrikkelenhet.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
 
