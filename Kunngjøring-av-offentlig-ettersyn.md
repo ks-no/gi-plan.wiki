@@ -1,0 +1,1 @@
+Kandidat for å lettere tilgjengeliggjøre informasjonen som blir sendt på høring
