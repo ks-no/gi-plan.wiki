@@ -26,19 +26,19 @@ Fra ePlansak:
 - Bestilling av oppstartsmøte - kandidat
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
-- [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.planleggingigangsatt.v2`
-- Kunngjøring og varsling av planoppstart - kandidat
-- [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
+- [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- Kunngjøring og varsling av planoppstart - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Planforslag ikke fremmet](Planforslag-avvist) - kandidat kostra rapportering
-- [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.besluttetoffentligettersyn.v2`
-- [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - kandidat
-- Høringsfrist utgått - kandidat
-- [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
-- [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
+- [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- Høringsfrist utgått - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
   - [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
   - [Planforslag ikke vedtatt](Planforslag-avvist) - kandidat kostra rapportering
-- [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.kunngjøringplanvedtak.v2`
-- [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.mottattklage.v2`
+- [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
 - Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
 
