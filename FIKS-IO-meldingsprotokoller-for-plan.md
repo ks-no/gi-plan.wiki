@@ -31,7 +31,7 @@ Fra ePlansak:
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.planforslagtatttilbehandling.v2`
 - [Planforslag ikke fremmet](Planforslag-avvist) - kandidat kostra rapportering
 - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.besluttetoffentligettersyn.v2`
-- Kunngjøring av offentlig ettersyn - kandidat
+- [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - kandidat
 - Høringsfrist utgått - kandidat
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.mottattinnsigelse.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.planvedtak.v2`
