@@ -1,8 +1,19 @@
 Kandidat for å lettere tilgjengeliggjøre informasjonen som blir sendt på høring
 
+![](https://github.com/ks-no/gi-plan/blob/master/Schema/KunngjøringAvOffentligEttersyn.png)
 
+Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2`
 
+Json Schema: https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json
 
+Eksempel: ...
+
+Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+
+Tilbakemelding kan også være:
+
+- `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
+- `no.ks.fiks.kvittering.serverfeil.v1` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
 Relaterte brukerhistorier:
 - (44) Jeg ønsker i minst mulig grad å manuelt håndtere, lete etter, laste ned  dokument for å kunne vise dem i planregisteret. 
