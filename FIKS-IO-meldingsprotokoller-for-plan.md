@@ -21,22 +21,22 @@ Dette er listen over eksisterende tjenester i v1
 
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
 Fra ePlansak:
-- [Bestilling av oppstartsmøte](Bestilling-av-oppstartsmøte) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
+- [Bestilling av oppstartsmøte](Bestilling-av-oppstartsmøte) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
-- [Planinitiativ stoppet](Planinitiativ-stoppet) - kandidat kostra rapportering
+- [Planinitiativ stoppet](Planinitiativ-stoppet) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
 - [Oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
 - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Kunngjøring og varsling av planoppstart](Kunngjøring-og-varsling-av-planoppstart) - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+- [Kunngjøring og varsling av planoppstart](Kunngjøring-og-varsling-av-planoppstart) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- avklares nærmere [Planforslag ikke fremmet](Planforslag-avvist) - kandidat kostra rapportering
+- avklares nærmere [Planforslag ikke fremmet](Planforslag-avvist) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Høringsfrist utgått](Høringsfrist-utgått) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
   - avklares nærmere [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
-  - avklares nærmere [Planforslag ikke vedtatt](Planforslag-avvist) - kandidat kostra rapportering
+  - avklares nærmere [Planforslag ikke vedtatt](Planforslag-avvist) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - avklares nærmere [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
