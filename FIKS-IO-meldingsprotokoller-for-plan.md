@@ -53,7 +53,7 @@ Fra eByggesak:
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
 - Forenklet endring av reguleringsplan
-- Vedtatt opphevelse
-- Trukket planforslag
-- Utgått/erstattet
-- Overstyrt
+- Vedtatt opphevelse `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- Trukket planforslag `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- Utgått/erstattet `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- Overstyrt `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
