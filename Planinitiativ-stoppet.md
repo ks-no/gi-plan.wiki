@@ -5,3 +5,11 @@ Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen be
 Mangler planbehandlingstype - Planinitiativ stoppet? Kostra rapporterer på dette
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlaninitiativStoppet.png)
+
+Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+
+[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
+
+[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/PlaninitiativStoppetN1/samplePlaninitiativStoppet.json)
+
+Returmeldingstype: no.ks.fiks.gi.plan.oppdatering.mottatt.v2
