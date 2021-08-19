@@ -13,3 +13,10 @@ Siden avvist er forbundet med en sak som ikke er saksbehandlet (for dårlig grun
 Det er foreslått å bruke `Ikke fremmet` på førstegangsbehandling og `Ikke vedtatt` på sluttbehandling
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanforslagAvvist.png)
+
+Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+
+[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
+[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/PlanforslagAvvistN1/samplePlanforslagAvvist.json)
+
+Returmeldingstype: no.ks.fiks.gi.plan.oppdatering.mottatt.v2
