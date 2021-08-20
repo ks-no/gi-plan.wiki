@@ -8,4 +8,4 @@ Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanbehandlinger.v2`
 
 [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/FinnPlanbehandlingerN1/sampleFinnPlanbehandlinger.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: ``
