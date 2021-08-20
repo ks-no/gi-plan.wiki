@@ -2,7 +2,7 @@
 
 Oppdater arealplan
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
+Meldingstype: `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
 
 [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.innsyn.finnplanbehandlinger.v2.schema.json)
 
