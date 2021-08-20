@@ -8,4 +8,6 @@ Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplaner.v2`
 
 [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/FinnPlanerN1/sampleFinnPlaner.json)
 
+[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
+
 Forventet resultat: `no.ks.fiks.gi.plan.innsyn.planerforsøk.v2`
