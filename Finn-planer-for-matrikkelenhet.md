@@ -6,9 +6,9 @@ Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
 
 [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/FinnPlanerForMatrikkelenhetN1/sampleFinnPlanForMatrikkelenhet.json)
 
-[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
-
 Returmeldingstype: `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
+
+[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
 
 Relaterte brukerhistorier: 
 - Innsynsbruker: Jeg får enkelt opp informasjon om hva eiendommen er regulert til (154)
