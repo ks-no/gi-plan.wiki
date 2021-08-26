@@ -7,6 +7,7 @@ Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
 [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/RegistrerDispensasjonForPlanN1/sampleRegistrerDispensasjonForPlan.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Eller: `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplanresultat.v2` hvor dispensasjonsid leveres tilbake for å ha mulighet for å oppdatere denne senere i 
 
 Tilbakemelding kan også være:
 
