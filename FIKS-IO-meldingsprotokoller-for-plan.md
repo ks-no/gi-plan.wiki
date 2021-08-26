@@ -34,11 +34,11 @@ Fra ePlansak:
 - [Høringsfrist utgått](Høringsfrist-utgått) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-  - avklares nærmere [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.planvedtakikraftsatt.v2`
+  - avklares nærmere [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
   - avklares nærmere [Planforslag ikke vedtatt](Planforslag-avvist) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- avklares nærmere [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.planvedtakmedutsattrettsvirkning.v2`
+- avklares nærmere [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - avklares nærmere Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
 
 Generell:
