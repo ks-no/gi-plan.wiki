@@ -44,7 +44,11 @@ Fra ePlansak:
 
 Generell:
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2` - kandidat isteden for detaljerte hendelser som over
+   - [Vedtatt opphevelse](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+   - [Trukket planforslag](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+   - [Utgått/erstattet](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+   - [Overstyrt](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2` 
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
@@ -53,7 +57,3 @@ Fra eByggesak:
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
 - Forenklet endring av reguleringsplan
-- Vedtatt opphevelse `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- Trukket planforslag `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- Utgått/erstattet `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- Overstyrt `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
