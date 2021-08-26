@@ -1,7 +1,6 @@
 ### Meldingsprotokoll som planregister må støtte mottak av for innsyn `no.ks.fiks.gi.plan.innsyn.v2`
 
 - [Finn planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
-  - [Resultat planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
 - [Finn planer](Finn-planer)
 - [Finn dispensasjoner](Finn-dispensasjoner)
 - [Finn planbehandlinger](Finn-planbehandlinger)
