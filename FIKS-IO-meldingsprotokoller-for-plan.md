@@ -48,7 +48,7 @@ Generell:
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
-- Oppdater dispensasjon (hvis en dispensasjon blir endret eller opphevet gjennom klagebehandling)
+- [Oppdater dispensasjon](Oppdater-dispensasjon) `no.ks.fiks.gi.plan.oppdatering.oppdaterdispensasjon.v2`
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
