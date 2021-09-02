@@ -21,33 +21,32 @@ Dette er listen over eksisterende tjenester i v1
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
 Fra ePlansak:
 - [Tildele planident](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
-- [Bestilling av oppstartsmøte](Bestilling-av-oppstartsmøte) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Registrer planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
-- [Planinitiativ stoppet](Planinitiativ-stoppet) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
-- [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Kunngjøring og varsling av planoppstart](Kunngjøring-og-varsling-av-planoppstart) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Planforslag ikke fremmet](Planforslag-avvist) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Høringsfrist utgått](Høringsfrist-utgått) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-  - avklares nærmere [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-  - avklares nærmere [Planforslag ikke vedtatt](Planforslag-ikke-vedtatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- avklares nærmere [Planvedtak med utsatt rettsvirkning](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- avklares nærmere Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
-
-Generell:
+- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Bestilling av oppstartsmøte](Bestilling-av-oppstartsmøte) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Planinitiativ stoppet](Planinitiativ-stoppet) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Planlegging igangsatt](Planlegging-igangsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Kunngjøring og varsling av planoppstart](Kunngjøring-og-varsling-av-planoppstart) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Planforslag tatt til behandling](Planforslag-tatt-til-behandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Planforslag ikke fremmet](Planforslag-avvist) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Besluttet offentlig ettersyn](Besluttet-offentlig-ettersyn) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Kunngjøring av offentlig ettersyn](Kunngjøring-av-offentlig-ettersyn) - `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Høringsfrist utgått](Høringsfrist-utgått) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Mottatt innsigelse](Mottatt-innsigelse) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Planvedtak](Planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+    - avklares nærmere [Planvedtak ikraftsatt](Planvedtak-ikraftsatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+    - avklares nærmere [Planvedtak med utsatt rettsvirkning - ved innsigelse eller klage](Planvedtak-med-utsatt-rettsvirkning) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+    - [Planforslag ikke vedtatt](Planforslag-ikke-vedtatt) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Kunngjøring av planvedtak](Kunngjøring-av-planvedtak) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - [Mottatt klage](Mottatt-klage) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
+  - avklares nærmere Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
    - [Vedtatt opphevelse](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
    - [Trukket planforslag](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
    - [Utgått/erstattet](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
    - [Overstyrt](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
-- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2` 
+ 
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
