@@ -1,5 +1,6 @@
 Kommunen har mottat innsigelse fra innsigelsesmyndighet. 
-https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/
+[Retningslinjer for innsigelse i plansaker](https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/)
+[Innsigelse i reguleringsplanveileder](https://www.regjeringen.no/no/dokumenter/reguleringsplanveileder/id2609532/?ch=6#id0140)
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/MottattInnsigelse.png)
 
