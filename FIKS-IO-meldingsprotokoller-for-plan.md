@@ -9,7 +9,7 @@
 - [Hent aktører](Hent-aktører)
 - [Hent relaterte planer](Hent-relaterte-planer)
 - [Hent kodeliste](Hent-kodeliste)
-- [Finn plandokumenter](Finn plandokumenter)
+- [Finn plandokumenter](Finn-plandokumenter)
 - [Hent planfil](Hent-planfil)
 - [Finn planer for område](Finn-planer-for-område)
 - [Hent bbox for plan](Hent-bbox-for-plan)
