@@ -1,0 +1,11 @@
+![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentRelatertePlaner.png)
+
+Meldingstype: `no.ks.fiks.gi.plan.innsyn.hentrelaterteplaner.v2`
+
+* [Json Schema](schema.json)
+* [Eksempel](hentrelaterteplaner.json)
+
+Forventet resultat: `no.ks.fiks.gi.plan.innsyn.relaterteplaner.v2`
+
+* [Json Schema](schema.json)
+* [Eksempel](relaterteplaner.json)
