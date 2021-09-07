@@ -5,15 +5,15 @@
 - [Finn dispensasjoner](Finn-dispensasjoner)
 - [Finn planbehandlinger](Finn-planbehandlinger)
 - [Hent arealplan](Hent-arealplan)
-- Hent gjeldende planbestemmelser
-- Hent aktører
-- Hent relaterte planer
-- Hent kodeliste
-- Finn plandokumenter
-- Hent planfil
-- Finn planer for område
-- Hent bbox for plan
-- Hent planområder
+- [Hent gjeldende planbestemmelser](Hent-gjeldende-planbestemmelser)
+- [Hent aktører](Hent-aktører)
+- [Hent relaterte planer](Hent-relaterte-planer)
+- [Hent kodeliste](Hent-kodeliste)
+- [Finn plandokumenter](Finn plandokumenter)
+- [Hent planfil](Hent-planfil)
+- [Finn planer for område](Finn-planer-for-område)
+- [Hent bbox for plan](Hent-bbox-for-plan)
+- [Hent planområder](Hent-planområder)
 - [Sjekk midlertidig forbud](Sjekk-midlertidig-forbud)
 
 Dette er listen over eksisterende tjenester i v1
