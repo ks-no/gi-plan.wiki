@@ -2,7 +2,7 @@
 
 Meldingstype: `no.ks.fiks.gi.plan.innsyn.hentgjeldendeplanbestemmelser.v2`
 
-[Json Schema](schema.json)
+[Json Schema](no.ks.fiks.gi.plan.innsyn.hentgjeldendeplanbestemmelser.v2.schema.json)
 
 [Eksempel](sampleFinnPlaner.json)
 
