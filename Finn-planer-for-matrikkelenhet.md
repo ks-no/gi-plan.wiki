@@ -8,6 +8,7 @@ Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
 
 Returmeldingstype: `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
 
+[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2.schema.json)
 [Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
 
 Relaterte brukerhistorier: 
