@@ -2,10 +2,10 @@
 
 Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanerforområde.v2`
 
-* [Json Schema](schema.json)
+* [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.hentplanomr%C3%A5der.v2.schema.json)
 * [Eksempel](finnplanerforområde.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.innsyn.planerforområde.v2`
 
-* [Json Schema](schema.json)
-* [Eksempel](planerforområde.json)
+* [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.planomr%C3%A5der.v2.schema.json)
+* [Eksempel](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/samplePlanomr%C3%A5de.json)
