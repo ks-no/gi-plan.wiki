@@ -28,7 +28,7 @@ Fra ePlansak:
    - [Trukket planforslag](Oppdater-arealplan) 
    - [Utgått/erstattet](Oppdater-arealplan) 
    - [Overstyrt](Oppdater-arealplan) 
- 
+ - Forenklet endring av reguleringsplan
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
@@ -36,4 +36,4 @@ Fra eByggesak:
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
-- Forenklet endring av reguleringsplan
+
