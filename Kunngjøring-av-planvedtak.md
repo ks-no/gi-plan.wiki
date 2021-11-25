@@ -5,6 +5,7 @@ Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2`
 [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringAvPlanvedtakN1/sampleKunngj%C3%B8ringAvPlanvedtak.json)
+
 [ReferanseDokumentfil](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringAvPlanvedtakN1/reguleringsplan_brev_melding_endelig_vedtak_med_informasjon_klagerett_bokm_mal.doc)
 
 Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
