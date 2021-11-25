@@ -7,7 +7,7 @@ Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2`
 
 [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/pos-gi-plan/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringOgVarslingAvPlanoppstartN1/sampleKunngj%C3%B8ringOgVarslingAvPlanoppstart.json)
+[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringOgVarslingAvPlanoppstartN1/sampleKunngj%C3%B8ringOgVarslingAvPlanoppstart.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
 
