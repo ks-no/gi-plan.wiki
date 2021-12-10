@@ -12,4 +12,4 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/PlaninitiativStoppet/payload.json)
 
-Returmeldingstype: no.ks.fiks.gi.plan.v2.oppdatering.mottatt
+Returmeldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
