@@ -3,13 +3,13 @@ Forslagsstiller er selv ansvarlig for å kunngjøre planoppstart og varsle de so
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/KunngjøringOgVarslingAvPlanoppstart.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringOgVarslingAvPlanoppstartN1/sampleKunngj%C3%B8ringOgVarslingAvPlanoppstart.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/Kunngj%C3%B8ringOgVarslingAvPlanoppstart/payload.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
 Tilbakemelding kan også være:
 
