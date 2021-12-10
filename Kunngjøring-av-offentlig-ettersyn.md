@@ -2,12 +2,12 @@ Kandidat for å lettere tilgjengeliggjøre informasjonen som blir sendt på hør
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/KunngjøringAvOffentligEttersyn.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
-- [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringAvOffentligEttersynN1/sampleKunngj%C3%B8ringAvOffentligEttersyn.json)
-- [ReferanseDokumentfil](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/Kunngj%C3%B8ringAvOffentligEttersynN1/reguleringsplan_brev_hoering_offentlig_ettersyn_bokm_mal.doc)
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
+- [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+- [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/Kunngj%C3%B8ringAvOffentligEttersyn/payload.json)
+- [ReferanseDokumentfil](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/Kunngj%C3%B8ringAvOffentligEttersyn/reguleringsplan_brev_hoering_offentlig_ettersyn_bokm_mal.doc)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
 Tilbakemelding kan også være:
 
