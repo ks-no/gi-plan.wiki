@@ -2,14 +2,14 @@ Hvis en dispensasjon blir endret eller opphevet gjennom klagebehandling så kan 
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/OppdaterDispensasjon.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.oppdaterdispensasjon.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.oppdater`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.oppdaterdispensasjon.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.oppdater.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/OppdaterDispensasjonN1/sampleOppdaterDispensasjon.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/OppdaterDispensasjon/payload.json)
 
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
 Tilbakemelding kan også være:
 
