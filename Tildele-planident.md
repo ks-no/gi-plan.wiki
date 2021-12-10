@@ -1,15 +1,15 @@
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/OpprettArealplan.png)
 
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.opprett`
 
-Json schema: https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2.schema.json
+[Jsonschema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.arealplan.opprett.schema.json)
 
-Eksempel: https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/ePlansak/ks.fiks.io.eplansak.sample/ks.fiks.io.eplansak.sample/sampleOpprettePlan.json
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/TildelePlanident/payload.json)
 
 [Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleNyPlanident.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.meldingomplanident.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.meldingomplanident.resultat`
 
 Validering: Det kan bare tildeles en planident pr saksnummer - `no.ks.fiks.gi.plan.oppdatering.valideringsfeil.v2`
 
