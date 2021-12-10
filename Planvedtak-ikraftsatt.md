@@ -11,3 +11,5 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 [JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/PlanvedtakIkraftsatt/payload.json)
+
+Returmeldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
