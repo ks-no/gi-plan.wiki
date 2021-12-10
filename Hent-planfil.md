@@ -1,9 +1,9 @@
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentPlanfil.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.innsyn.hentplanfil.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planfil.hent`
 
-* [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.hentplanfil.v2.schema.json)
-* [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/HentPlanfilN1/sampleHentPlanfil.json)
+* [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planfil.hent.schema.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/HentPlanfil/payload.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.innsyn.planfil.v2`
 
