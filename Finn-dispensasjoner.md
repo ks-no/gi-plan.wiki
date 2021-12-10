@@ -10,6 +10,6 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.dispensasjoner.finn`
 
 Forventet resultat: `no.ks.fiks.gi.plan.v2.innsyn.dispensasjoner.resultat`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.dispensasjoner.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.dispensasjoner.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatDispensasjoner.json)
