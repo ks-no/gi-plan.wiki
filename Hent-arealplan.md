@@ -2,10 +2,10 @@
 
 Hent arealplan
 
-Meldingstype: `no.ks.fiks.gi.plan.innsyn.hentarealplan.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.arealplan.hent`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.innsyn.hentarealplan.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.arealplan.hent.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/HentArealplanN1/sampleHentArealplan.json)(ikke implementert)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/HentArealplan/payload.json)(ikke implementert)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
