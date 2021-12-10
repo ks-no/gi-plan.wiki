@@ -1,14 +1,14 @@
 ![Finn planer for matrikkelenhet](https://github.com/ks-no/gi-plan/blob/d0e1c5b94c9ff7e7ae6fbb0ef2922d4f7d8106e0/Schema/FinnPlanerForMatrikkelenhet.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.finn`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.innsyn.finnplanerformatrikkelenhet.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.finn.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/FinnPlanerForMatrikkelenhetN1/sampleFinnPlanForMatrikkelenhet.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/FinnPlanerForMatrikkelenhet/payload.json)
 
-Returmeldingstype: `no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2`
+Returmeldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.resultat`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.innsyn.planerformatrikkelenhet.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
 
