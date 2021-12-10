@@ -6,6 +6,8 @@ Rettsvirkningen av en plan inntrer normalt fra vedtakstidspunktet, jf. plan- og 
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanvedtakIkraftsatt.png)
 
-[JsonSchema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2.schema.json)
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/PlanvedtakIkraftsattN1/samplePlanvedtakIkraftsatt.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/PlanvedtakIkraftsatt/payload.json)
