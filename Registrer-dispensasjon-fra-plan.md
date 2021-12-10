@@ -1,12 +1,12 @@
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/RegistrerDispensasjonPlan.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
-[Json Schema](https://github.com/ks-no/gi-plan/blob/master/Schema/no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/RegistrerDispensasjonFraPlanN1/sampleRegistrerDispensasjonFraPlan.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/RegistrerDispensasjonFraPlan/payload.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 Eller: `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplanresultat.v2` hvor dispensasjonsid leveres tilbake for å ha mulighet for å oppdatere denne senere i [Oppdater dispensasjon](Oppdater-dispensasjon)
 
 Tilbakemelding kan også være:
