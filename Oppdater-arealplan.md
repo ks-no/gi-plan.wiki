@@ -2,10 +2,10 @@ Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus t
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/OppdaterArealplan.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
-* [Json Schema](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/Schema/no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2.schema.json)
-* [Eksempel](https://github.com/ks-no/fiks-protokoll-validator/blob/main/api/KS.FiksProtokollValidator.WebAPI/TestCases/no.ks.fiks.gi.plan.klient/OppdaterArealplanN1/sampleOppdaterArealplan.json)
+* [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/OppdaterArealplan/payload.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.oppdatering.mottatt.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
