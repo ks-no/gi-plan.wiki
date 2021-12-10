@@ -2,7 +2,7 @@ Kommunen har besluttet å sende planen på høring og offentlig ettersyn. Kommun
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/BesluttetOffentligEttersyn.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.oppdatering.registrerPlanbehandling.v2`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json) 
 
