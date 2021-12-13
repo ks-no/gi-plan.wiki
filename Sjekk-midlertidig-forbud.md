@@ -4,6 +4,6 @@ Relatert til nasjonal sjekkliste for byggesak [1.87 - Er eiendommen omfattet av 
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Schema/SjekkMidlertidigForbud.png)
 
-[JsonSchema]()
+[JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.innsyn.sjekkmidlertidigforbud.v2.schema.json)
 
 [Eksempel]()
