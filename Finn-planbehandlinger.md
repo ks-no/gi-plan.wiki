@@ -8,4 +8,6 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planbehandlinger.finn`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/FinnPlanbehandlinger/payload.json)
 
-Forventet resultat: ``
+Forventet resultat: `no.ks.fiks.gi.plan.v2.innsyn.planbehandlinger.resultat`
+
+[Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planbehandlinger.resultat.schema.json)
