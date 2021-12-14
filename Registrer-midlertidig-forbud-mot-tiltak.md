@@ -4,7 +4,7 @@ https://www.regjeringen.no/no/dokument/dep/kmd/veiledninger_brosjyrer/2009/lovko
 
 Nasjonal sjekkliste for byggesak 3.33 Må det nedlegges midlertidig forbud mot tiltak?  https://ftb-checklist.dibk.no/checklist/RS/12051?Category=3
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/RegistrerMidlertidigForbudMotTiltak.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/RegistrerMidlertidigForbudMotTiltak.png)
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2.schema.json)
 
