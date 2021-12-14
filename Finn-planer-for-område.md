@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/FinnPlanerForOmråde.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/FinnPlanerForOmråde.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.finn`
 
