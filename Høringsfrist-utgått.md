@@ -1,6 +1,6 @@
 Kan registreres samtidig med kunngjøring av offentlig ettersyn så perioden for høring blir tilgjengelig
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/HøringsfristUtgått.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/HøringsfristUtgått.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
