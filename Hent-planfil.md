@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentPlanfil.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/HentPlanfil.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planfil.hent`
 
