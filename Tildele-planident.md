@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/OpprettArealplan.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/OpprettArealplan.png)
 
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.opprett`
