@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentArealplan.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/HentArealplan.png)
 
 Hent arealplan
 
