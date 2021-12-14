@@ -4,7 +4,7 @@ Kommunen har mottat innsigelse fra innsigelsesmyndighet.
 
 [Innsigelse i reguleringsplanveileder](https://www.regjeringen.no/no/dokumenter/reguleringsplanveileder/id2609532/?ch=6#id0140)
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/MottattInnsigelse.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/MottattInnsigelse.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
