@@ -5,7 +5,7 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.finn`
 * [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.finn.schema.json)
 * [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/FinnPlanerForOmr%C3%A5de/payload.json)
 
-Forventet resultat: `no.ks.fiks.gi.plan.innsyn.planerforområde.v2`
+Forventet resultat: `no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.resultat`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.resultat.schema.json)
 
