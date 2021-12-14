@@ -1,7 +1,7 @@
 Varsel om oppstart 
 Forslagsstiller er selv ansvarlig for å kunngjøre planoppstart og varsle de som skal varsles om at planarbeidet setter i gang. I samråd med kommunen lager forslagsstiller oversikt over hvilke berørte naboer, vel, myndigheter og interesseorganisasjoner som skal varsles. Krav til kunngjøring og varsling om oppstart står i § 5 i forskrift om behandling av private planforslag. 
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/KunngjøringOgVarslingAvPlanoppstart.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/KunngjøringOgVarslingAvPlanoppstart.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
