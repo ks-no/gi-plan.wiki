@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/FinnPlaner.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/FinnPlaner.png)
 
 Finn planer
 
