@@ -3,7 +3,7 @@ Hvis ikke kommunen selv er forslagsstiller, sender forslagsstiller inn et planin
 
 Ref til pbl § 12-8 og forskrift om behandling av private planforslag.
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/BestillingAvOppstartsmøte.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/BestillingAvOppstartsmøte.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
