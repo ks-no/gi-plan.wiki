@@ -1,6 +1,6 @@
 Hvis en dispensasjon blir endret eller opphevet gjennom klagebehandling så kan den oppdateres i planregister med denne meldingen.
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/OppdaterDispensasjon.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/OppdaterDispensasjon.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.oppdater`
 
