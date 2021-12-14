@@ -1,6 +1,6 @@
 Kommunestyret eller departementet har vedtatt planen med rettsvirkning.
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/Planvedtak.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/Planvedtak.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
