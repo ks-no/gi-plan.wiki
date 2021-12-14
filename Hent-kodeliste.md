@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentKodeliste.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/HentKodeliste.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.kodeliste.hent`
 
