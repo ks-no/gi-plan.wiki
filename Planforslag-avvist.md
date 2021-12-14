@@ -10,7 +10,7 @@ https://lovdata.no/lov/2008-06-27-71/§12-11
 
 Det er foreslått å bruke `Ikke fremmet` på førstegangsbehandling og `Ikke vedtatt` på sluttbehandling
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanforslagAvvist.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/PlanforslagAvvist.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
