@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/FinnPlanbehandlinger.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/FinnPlanbehandlinger.png)
 
 Finn planbehandlinger
 
