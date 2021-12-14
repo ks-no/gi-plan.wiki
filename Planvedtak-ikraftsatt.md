@@ -4,7 +4,7 @@ For ikraftsatt er det datoen for endelig planvedtak, eller (dersom innsigelse tr
 
 Rettsvirkningen av en plan inntrer normalt fra vedtakstidspunktet, jf. plan- og bygningsloven § 12-4. Dersom kommunen har bestemt at hel eller delvis ikrafttreden skal skje på senere tidspunkt, skal ikrafttredelsestidspunktet framgå av planregisteret.
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanvedtakIkraftsatt.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/PlanvedtakIkraftsatt.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
