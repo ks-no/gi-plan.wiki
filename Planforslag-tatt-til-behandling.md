@@ -1,6 +1,6 @@
 Kommunen har besluttet at planprosessen å starte opp. 
 
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/PlanforslagTattTilBehandling.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/PlanforslagTattTilBehandling.png)
  
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
