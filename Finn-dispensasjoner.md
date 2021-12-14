@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/FinnDispensasjoner.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/FinnDispensasjoner.png)
 
 Finn dispensasjoner
 
