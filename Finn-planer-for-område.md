@@ -8,3 +8,5 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.finn`
 Forventet resultat: `no.ks.fiks.gi.plan.innsyn.planerforområde.v2`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerforomraade.resultat.schema.json)
+
+* [Eksempel](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
