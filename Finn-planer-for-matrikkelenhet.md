@@ -10,7 +10,7 @@ Returmeldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.resulta
 
 [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planerformatrikkelenhet.resultat.schema.json)
 
-[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlaner.json)
+[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatPlanerForMatrikkelenhet.json)
 
 Relaterte brukerhistorier: 
 - Innsynsbruker: Jeg får enkelt opp informasjon om hva eiendommen er regulert til (154)
