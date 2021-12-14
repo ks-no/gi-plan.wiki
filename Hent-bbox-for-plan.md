@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/HentBboxForPlan.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/HentBboxForPlan.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.bboxforplan.hent`
 
