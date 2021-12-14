@@ -1,4 +1,4 @@
-![](https://github.com/ks-no/gi-plan/blob/master/Schema/Kunngj%C3%B8ringPlanvedtak.png)
+![](https://github.com/ks-no/gi-plan/blob/master/Modeller/Kunngj%C3%B8ringPlanvedtak.png)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
