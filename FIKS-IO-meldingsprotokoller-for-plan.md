@@ -18,10 +18,10 @@
 
 Dette er listen over eksisterende tjenester i v1
 
-### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.oppdatering.v2`
+### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.v2.oppdatering`
 Fra ePlansak:
 - [Tildele planident/Opprette arealplan](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
-- [Registrer/oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.oppdatering.registrerplanavgrensning.v2`
+- [Registrer/oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.v2.oppdatering.planavgrensning.registrer`
 - [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
    - [Vedtatt opphevelse](Oppdater-arealplan) 
