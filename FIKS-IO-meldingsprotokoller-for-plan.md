@@ -1,4 +1,4 @@
-### Meldingsprotokoll som planregister må støtte mottak av for innsyn `no.ks.fiks.gi.plan.innsyn.v2`
+### Meldingsprotokoll som planregister må støtte mottak av for innsyn `no.ks.fiks.gi.plan.v2.innsyn`
 
 - [Finn planer for matrikkelenhet](Finn-planer-for-matrikkelenhet) 
 - [Finn planer](Finn-planer)
