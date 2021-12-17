@@ -1,6 +1,6 @@
 ![](https://github.com/ks-no/gi-plan/blob/master/Modeller/RegistrerDispensasjonPlan.png)
 
-Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
+Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
