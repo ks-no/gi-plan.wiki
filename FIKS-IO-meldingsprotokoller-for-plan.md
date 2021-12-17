@@ -20,10 +20,10 @@ Dette er listen over eksisterende tjenester i v1
 
 ### Meldingsprotokoll som planregister må støtte mottak av for oppdatering `no.ks.fiks.gi.plan.v2.oppdatering`
 Fra ePlansak:
-- [Tildele planident/Opprette arealplan](Tildele-planident) `no.ks.fiks.gi.plan.oppdatering.opprettarealplan.v2`
+- [Tildele planident/Opprette arealplan](Tildele-planident) `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.opprett`
 - [Registrer/oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.v2.oppdatering.planavgrensning.registrer`
-- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.oppdatering.registrerplanbehandling.v2`
-- [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.oppdatering.oppdaterarealplan.v2`
+- [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
+- [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.oppdater`
    - [Vedtatt opphevelse](Oppdater-arealplan) 
    - [Trukket planforslag](Oppdater-arealplan) 
    - [Utgått/erstattet](Oppdater-arealplan) 
@@ -31,8 +31,8 @@ Fra ePlansak:
  - Forenklet endring av reguleringsplan
 
 Fra eByggesak:
-- [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.oppdatering.registrerdispensasjonplan.v2`
-- [Oppdater dispensasjon](Oppdater-dispensasjon) `no.ks.fiks.gi.plan.oppdatering.oppdaterdispensasjon.v2`
+- [Registrer dispensasjon fra plan](Registrer-dispensasjon-fra-plan) `no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.registrer`
+- [Oppdater dispensasjon](Oppdater-dispensasjon) `no.ks.fiks.gi.plan.v2.oppdatering.dispensasjon.oppdater`
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.gi.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
