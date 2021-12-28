@@ -14,5 +14,5 @@ Returmeldingstype: `no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.resultat`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.resultat.schema.json)
 
-[Eksempel]()
+[Eksempel](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleResultatMidlertidigForbud.json)
 
