@@ -9,3 +9,10 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.sjekk`
 [JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.sjekk.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/SjekkMidlertidigForbud/payload.json)
+
+Returmeldingstype: `no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.resultat`
+
+[JsonSchema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.midlertidigforbud.resultat.schema.json)
+
+[Eksempel]()
+
