@@ -3,7 +3,7 @@
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planomraader.hent`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.innsyn.planomraader.hent.schema.json)
-* [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/HentPlanomr%C3%A5der/payload.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/HentPlanomraader/payload.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.v2.innsyn.planomraader.resultat`
 
