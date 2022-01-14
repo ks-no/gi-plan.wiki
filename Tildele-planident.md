@@ -7,9 +7,9 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.opprett`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/TildelePlanident/payload.json)
 
-[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleNyPlanident.json)
-
 Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.meldingomplanident.resultat`
+
+[Returmelding](https://github.com/ks-no/gi-plan/blob/master/Eksempelklient/Planregister/ks.fiks.io.digitaltplanregister.sample/sampleNyPlanident.json)
 
 Validering: Det kan bare tildeles en planident pr saksnummer - `no.ks.fiks.gi.plan.oppdatering.valideringsfeil.v2`
 
