@@ -6,7 +6,7 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/H%C3%B8ringsfristUtg%C3%A5tt/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/HoeringsfristUtgaatt/payload.json)
 
 Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
