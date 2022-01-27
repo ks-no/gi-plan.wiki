@@ -27,7 +27,7 @@ Fra ePlansak:
    - [Vedtatt opphevelse](Vedtatt-opphevelse) 
    - [Trukket planforslag](Trukket-planforslag) 
    - [Utgått/erstattet](Utgått-Erstattet) 
-   - [Overstyrt](Oppdater-arealplan) 
+   - [Overstyrt](Overstyrt) 
  - Forenklet endring av reguleringsplan
 
 Fra eByggesak:
