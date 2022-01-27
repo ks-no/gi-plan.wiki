@@ -25,7 +25,7 @@ Fra ePlansak:
 - [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.oppdater`
    - [Vedtatt opphevelse](Vedtatt-opphevelse) 
-   - [Trukket planforslag](Oppdater-arealplan) 
+   - [Trukket planforslag](Trukket-planforslag) 
    - [Utgått/erstattet](Oppdater-arealplan) 
    - [Overstyrt](Oppdater-arealplan) 
  - Forenklet endring av reguleringsplan
