@@ -1,4 +1,4 @@
-Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus til Opphevet, Overstyrt, utgått/erstattet eller andre statuser.  
+Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus til [Opphevet](Opphevet), Overstyrt, utgått/erstattet eller andre statuser.  
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Modeller/OppdaterArealplan.png)
 
