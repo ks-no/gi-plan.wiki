@@ -1,5 +1,5 @@
-Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus til [
-- [Vedtatt opphevelse](Vedtatt-opphevelse) 
+Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus til
+   - [Vedtatt opphevelse](Vedtatt-opphevelse) 
    - [Trukket planforslag](Trukket-planforslag) 
    - [Utgått/erstattet](Utgått-Erstattet) 
    - [Overstyrt](Overstyrt) 
