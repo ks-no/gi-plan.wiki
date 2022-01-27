@@ -24,7 +24,7 @@ Fra ePlansak:
 - [Registrer/oppdater planavgrensning](Registrer-planavgrensning) `no.ks.fiks.gi.plan.v2.oppdatering.planavgrensning.registrer`
 - [Registrer planbehandling](Registrer-planbehandling) `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 - [Oppdater arealplan](Oppdater-arealplan) `no.ks.fiks.gi.plan.v2.oppdatering.arealplan.oppdater`
-   - [Vedtatt opphevelse](Oppdater-arealplan) 
+   - [Vedtatt opphevelse](Vedtatt-opphevelse) 
    - [Trukket planforslag](Oppdater-arealplan) 
    - [Utgått/erstattet](Oppdater-arealplan) 
    - [Overstyrt](Oppdater-arealplan) 
