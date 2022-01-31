@@ -1,4 +1,4 @@
-![Finn planer for adresse](https://github.com/ks-no/gi-plan/blob/d0e1c5b94c9ff7e7ae6fbb0ef2922d4f7d8106e0/Schema/FinnPlanerForAdresse.png)
+![Finn planer for adresse](https://github.com/ks-no/gi-plan/blob/master/Modeller/FinnPlanerForAdresse.png?raw=true)
 
 Meldingstype: `no.ks.fiks.gi.plan.v2.innsyn.planerforadresse.finn`
 
