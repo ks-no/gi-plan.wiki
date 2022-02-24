@@ -6,7 +6,7 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvPlanvedtak/payload.json)
 
-[Attachments](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvPlanvedtak)
+[Attachments](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvPlanvedtak/Attachments)
 
 Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
