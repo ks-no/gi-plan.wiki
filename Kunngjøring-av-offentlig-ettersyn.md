@@ -5,7 +5,7 @@ Kandidat for å lettere tilgjengeliggjøre informasjonen som blir sendt på hør
 Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 - [Json Schema](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Schema/no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 - [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvOffentligEttersyn/payload.json)
-- [ReferanseDokumentfil](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvOffentligEttersyn/reguleringsplan_brev_hoering_offentlig_ettersyn_bokm_mal.doc)
+- [Attachments](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvOffentligEttersyn/Attachments)
 
 Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
