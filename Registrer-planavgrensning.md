@@ -1,4 +1,4 @@
-Planinitiativ registeres som omriss i planregister
+Planinitiativ registeres med planområde for planlegging igangsatt(kalt også planomriss, planavgrensning, varslingsgrense, mm) i planregister
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Modeller/RegistrerPlanavgrensning.png)
 
