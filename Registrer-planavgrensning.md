@@ -1,4 +1,4 @@
-Planinitiativ registeres med planområde for planlegging igangsatt(kalt også planomriss, planavgrensning, varslingsgrense, mm) i planregister
+Planinitiativ registeres med [planområde for planlegging igangsatt](https://dibk.atlassian.net/wiki/spaces/FP/pages/2056060932/Datamodell+for+Planomr+de+for+planlegging+igangsatt)(kalt også planomriss, planavgrensning, varslingsgrense, mm) i planregister
 
 ![](https://github.com/ks-no/gi-plan/blob/master/Modeller/RegistrerPlanavgrensning.png)
 
