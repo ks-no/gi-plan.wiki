@@ -11,6 +11,8 @@ Meldingstype: `no.ks.fiks.gi.plan.v2.oppdatering.planbehandling.registrer`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-client-dotnet/blob/main/KS.Fiks.Plan.Client/Samples/BestillingAvOppstartsm%C3%B8te/payload.json)
 
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/BestillingAvOppstartsm%C3%B8te/Attachments)
+
 Forventet resultat: `no.ks.fiks.gi.plan.v2.oppdatering.mottatt`
 
 Tilbakemelding kan også være:
